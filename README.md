@@ -1,50 +1,39 @@
-# Createx (Toxa) — Onlayn Kurslar & Ijodiy Raqamli Studiya
+# OBRAZ (Toxa)
 
-Createx — marketing, menejment, UI/UX dizayn va dasturlash bo'yicha amaliy tajribaga asoslangan xalqaro ta'lim va raqamli agentlik platformasining klassik shveysarcha uslubdagi veb-interfeysi (UI).
+Toshkentdagi ijodiy kasblar maktabi uchun sayt: SMM va target, grafik dizayn, mobilografiya, fotografiya va podkast.
 
----
+OBRAZ — oʻylab topilgan maktab, sayt portfolio uchun UI namunasi. Ustozlar, manzil va narxlar namuna sifatida yozilgan.
 
-## 📸 Veb-Sahifa Ko'rinishi (Skrinshot)
+Sayt: https://qodirovtoirbektts-jpg.github.io/toxa-createx/
 
-![Createx Veb-Sahifa Skrinshoti](./preview.png)
+![Sayt koʻrinishi](./preview.png)
 
----
+## Saytda nimalar bor
 
-## 🌟 Asosiy Imkoniyatlar va Funksiyalar
+- Kurslar roʻyxati: yoʻnalish boʻyicha saralanadi, har birida davomiylik, dars kunlari, ustoz va oylik narx.
+- Bepul vebinarlar: sanalar bugungi kundan hisoblanadi, eng yaqinigacha teskari sanoq ishlaydi.
+- Kursga yozilish va vebinarga roʻyxatdan oʻtish oynasi.
+- Konsultatsiya formasi (ism va telefon tekshiriladi).
+- Mobil menyu, telefon va planshetga moslashgan.
 
-1. **Createx Brend Korporativ Uslubi**:
-   - Yorituvchi Createx qizil-olovrang aksenti (`#ff3f3a`), qat'iy grafit to'q rang (`#1e212c`) va toza oq kartalar uyg'unligi.
-   - `Ubuntu` va `Lato` shriftlari orqali professional biznes va ta'lim muhiti.
+## Ishga tushirish
 
-2. **Jonli Tadbirlar Teskari Sanagichi (Countdown Timer Widget)**:
-   - Keyingi bepul onlayn mahorat darsi va vebinar boshlanishiga qadar real vaqtda harakatlanuvchi sekundomer (kun, soat, daqiqa, soniya).
+`index.html` faylini brauzerda oching.
 
-3. **Kurslar Bo'yicha Filtrlash (Category Tabs)**:
-   - Barcha yo'nalishlar, Raqamli marketing, Agile menejment, UI/UX dizayn va Veb dasturlash kurslarini lahzada filtrlash.
+## Texnologiyalar
 
-4. **15 Daqiqalik Bepul Karyera Konsultatsiyasi Modali**:
-   - Mutaxassis bilan video orqali rezyume va yo'nalish tahlili uchun qulay bron qilish oynasi.
+HTML, CSS, oddiy JavaScript. Shriftlar — Unbounded va Inter, ikonkalar — Font Awesome.
 
-5. **Kompaniya Statistikasi & Afzalliklari**:
-   - 1200+ bitiruvchilar, 84 ta kurs, 16 ta amaliyotchi tyutorlar ko'rsatkichlari.
+## Fotosuratlar
 
----
+Wikimedia Commons, erkin litsenziyalar:
 
-## 🛠 Texnologiyalar Steki
-
-- **HTML5**: Semantik korporativ andoza.
-- **CSS3 (Vanilla)**: Moslashuvchan kartalar, soyaning silliq o'tishlari, to'liq mobil moslashuvchanlik.
-- **JavaScript (ES6+)**: Jonli sekundomer algoritmi, kategoriya tablari boshqaruvi, konsultatsiya shakli validatsiyasi.
-- **Shriftlar**: Google Fonts (Ubuntu, Lato).
-
----
-
-## 🔗 Havolalar
-
-- **GitHub Repositoriyasi**: [https://github.com/qodirovtoirbektts-jpg/toxa-createx](https://github.com/qodirovtoirbektts-jpg/toxa-createx)
-- **Jonli Veb-Sahifa (Live Demo)**: [https://qodirovtoirbektts-jpg.github.io/toxa-createx/](https://qodirovtoirbektts-jpg.github.io/toxa-createx/)
-
----
-
-### 👨‍💻 Muallif
-**Toxa (qodirovtoirbektts-jpg)**
+| Fayl | Muallif | Litsenziya |
+|---|---|---|
+| hero.jpg | THOR | CC BY 2.0 |
+| smm.jpg | Santeri Viinamäki | CC BY-SA 4.0 |
+| dizayn.jpg | Céréales Killer | CC BY-SA 3.0 |
+| mobilografiya.jpg | David Adam Kess | CC BY-SA 4.0 |
+| foto.jpg | Casey Jones, U.S. Navy | Jamoat mulki |
+| vebinar.jpg | Mvolz | CC0 |
+| podkast.jpg | David Martín | CC BY-SA 2.0 |
